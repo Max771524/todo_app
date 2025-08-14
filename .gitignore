@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 虛擬環境
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+
+# 資料庫與輸出檔
+*.db
+*.sqlite
+*.sqlite3
+*.csv
